@@ -14,9 +14,9 @@ aircraft:design:zero_lift_drag_coeff_factor,0.85,unitless
 mission:reserve_fuel_margin, 0.05,unitless
 
 ## Aircraft Systems and Equipment
-aircraft:hydraulics:system_pressure,3000.0,psi
-aircraft:landing_gear:main_gear_oleo_length,86.91,inch
-aircraft:landing_gear:nose_gear_oleo_length,55.404,inch
+#aircraft:hydraulics:system_pressure,3000.0,psi
+#aircraft:landing_gear:main_gear_oleo_length,86.91,inch
+#aircraft:landing_gear:nose_gear_oleo_length,55.404,inch
 
 ## Aircraft Crew and Payload
 aircraft:crew_and_payload:baggage_mass_per_passenger,30,lbm
@@ -44,13 +44,13 @@ aircraft:engine:num_engines,2,unitless
 aircraft:engine:reference_mass,5778.86,lbm
 aircraft:engine:reference_sls_thrust,23814,lbf
 aircraft:engine:scale_mass,True,unitless
-aircraft:engine:scale_factor,1.0000251952632904,unitless
+#aircraft:engine:scale_factor,1.0000251952632904,unitless
 aircraft:engine:scaled_sls_thrust,23814.6,lbf
 aircraft:engine:wing_locations,0.3643,unitless
 aircraft:engine:additional_mass_fraction,0,unitless
 
-aircraft:nacelle:avg_diameter,6.84125,ft
-aircraft:nacelle:avg_length,11.2583,ft
+#aircraft:nacelle:avg_diameter,6.84125,ft
+#aircraft:nacelle:avg_length,11.2583,ft
 aircraft:nacelle:laminar_flow_lower,0,unitless
 aircraft:nacelle:laminar_flow_upper,0,unitless
 
@@ -61,11 +61,11 @@ aircraft:fuel:total_capacity,35000,lbm
 ### Wing
 aircraft:wing:aeroelastic_tailoring_factor,0.0,unitless
 aircraft:wing:airfoil_technology,1.8,unitless
-aircraft:wing:area,1220.15,ft**2
+#aircraft:wing:area,1220.15,ft**2
 # aircraft:wing:aspect_ratio,9.5156,unitless
-aircraft:wing:span,103.27,ft
+#aircraft:wing:span,103.27,ft
 aircraft:wing:chord_per_semispan_distribution,0.425339,0.240763,0.0974595,unitless
-aircraft:wing:control_surface_area_ratio,0.3183,unitless
+#aircraft:wing:control_surface_area_ratio,0.3183,unitless
 aircraft:wing:dihedral,6,deg
 aircraft:wing:glove_and_bat,0,ft**2
 aircraft:wing:input_station_distribution,0,0.36435,1,unitless
@@ -75,31 +75,31 @@ aircraft:wing:load_path_sweep_distribution,21.5956,26.3004,deg
 aircraft:wing:max_camber_at_70_semispan,2,unitless
 aircraft:wing:span_efficiency_factor,0.88,unitless
 aircraft:wing:span_efficiency_reduction,False,unitless
-aircraft:wing:sweep,27.3292,deg
-aircraft:wing:taper_ratio,0.301823,unitless
-aircraft:wing:thickness_to_chord,0.116375,unitless
+#aircraft:wing:sweep,27.3292,deg
+#aircraft:wing:taper_ratio,0.301823,unitless
+#aircraft:wing:thickness_to_chord,0.116375,unitless
 aircraft:wing:thickness_to_chord_distribution,0.147033,0.0931539,0.135334,unitless
-aircraft:wing:ultimate_load_factor,3.75,unitless
+#aircraft:wing:ultimate_load_factor,3.75,unitless
 
 ### Horizontal Tail
 aircraft:horizontal_tail:num_tails, 1, unitless
-aircraft:horizontal_tail:area, 265.90,ft**2
+#aircraft:horizontal_tail:area, 265.90,ft**2
 aircraft:horizontal_tail:aspect_ratio,4.2657,unitless
 aircraft:horizontal_tail:laminar_flow_lower,0,unitless
 aircraft:horizontal_tail:laminar_flow_upper,0,unitless
 aircraft:horizontal_tail:sweep,30.655,deg
-aircraft:horizontal_tail:taper_ratio,0.3944,unitless
+#aircraft:horizontal_tail:taper_ratio,0.3944,unitless
 aircraft:horizontal_tail:thickness_to_chord,0.1736,unitless
 aircraft:horizontal_tail:vertical_tail_mount_location,0,unitless
 
 ### Vertical Tail
-aircraft:vertical_tail:area, 200.17, ft**2
+#aircraft:vertical_tail:area, 200.17, ft**2
 aircraft:vertical_tail:aspect_ratio,1.6544,unitless
 aircraft:vertical_tail:laminar_flow_lower,0,unitless
 aircraft:vertical_tail:laminar_flow_upper,0,unitless
 aircraft:vertical_tail:num_tails,1,unitless
 aircraft:vertical_tail:sweep,35.5718,deg
-aircraft:vertical_tail:taper_ratio,0.3355,unitless
+#aircraft:vertical_tail:taper_ratio,0.3355,unitless
 aircraft:vertical_tail:thickness_to_chord,0.201,unitless
 
 ### Other
@@ -108,9 +108,9 @@ aircraft:fins:num_fins,0,unitless
 ## Fuselage
 aircraft:fuselage:laminar_flow_lower,0.0,unitless
 aircraft:fuselage:laminar_flow_upper,0.0,unitless
-aircraft:fuselage:length,119.192,ft
-aircraft:fuselage:max_height,11.548,ft
-aircraft:fuselage:max_width,10.564,ft
+#aircraft:fuselage:length,119.192,ft
+#aircraft:fuselage:max_height,11.548,ft
+#aircraft:fuselage:max_width,10.564,ft
 aircraft:fuselage:military_cargo_floor,False,unitless
 aircraft:fuselage:passenger_compartment_length,84.11,ft
 
@@ -124,6 +124,15 @@ mission:takeoff:lift_coefficient_max,1.8,unitless
 mission:landing:lift_coefficient_max,2.77295,unitless
 mission:takeoff:fuel_mass, 500, lbm # TODO check this value
 mission:takeoff:lift_over_drag, 17.35, unitless  # TODO check this value
+
+## additional inputs for mission
+aircraft:anti_icing:mass,0, lbm
+aircraft:instruments:mass, 0, lbm
+aircraft:propulsion:total_misc_mass, 0,lbm
+aircraft:engine:thrust_reversers_mass, 0,lbm
+
+
+
 
 aircraft:design:cruise_mach,0.78,unitless
 # mission:summary:fuel_flow_scaler,1,unitless
