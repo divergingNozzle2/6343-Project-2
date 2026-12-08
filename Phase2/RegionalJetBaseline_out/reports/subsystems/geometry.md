@@ -4,7 +4,7 @@
 | :- | :- | :- |
 | aircraft:wing:area | 1220.15 | ft**2 |
 | aircraft:wing:span | 103.27 | ft |
-| aircraft:wing:aspect_ratio | 8.74 | - |
+| aircraft:wing:aspect_ratio | 9.516 | - |
 | aircraft:wing:sweep | 27.33 | deg |
 
 ## Empennage

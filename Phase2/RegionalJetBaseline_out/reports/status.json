@@ -2,10 +2,10 @@
  "Problem": "RegionalJetBaseline",
  "Script": "RegionalJetModel/RegionalJetBaseline.py",
  "Optimizer": "pyOptSparse_IPOPT",
- "Number of driver iterations": 44,
- "Number of model evals": 45,
- "Number of deriv evals": 35,
- "Wall clock run time": "00 hours 03 minutes 30 seconds 265.4 milliseconds",
+ "Number of driver iterations": 32,
+ "Number of model evals": 33,
+ "Number of deriv evals": 28,
+ "Wall clock run time": "00 hours 01 minutes 12 seconds 149.7 milliseconds",
  "Exit status": "SUCCESS",
- "Report generation date and time": "2026-11-18 01:59:01 "
+ "Report generation date and time": "2026-12-08 09:11:10 "
 }

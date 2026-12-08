@@ -477,7 +477,7 @@ traj
     parameters:aircraft:vertical_tail:laminar_flow_upper             [0.]                  aircraft:vertical_tail:laminar_flow_upper                                       
     parameters:aircraft:vertical_tail:wetted_area                    [0.]                  aircraft:vertical_tail:wetted_area                                              
     parameters:aircraft:wing:area                                    [1220.15]             aircraft:wing:area                                                              
-    parameters:aircraft:wing:aspect_ratio                            [0.]                  aircraft:wing:aspect_ratio                                                      
+    parameters:aircraft:wing:aspect_ratio                            [9.5156]              aircraft:wing:aspect_ratio                                                      
     parameters:aircraft:wing:characteristic_length                   [0.]                  aircraft:wing:characteristic_length                                             
     parameters:aircraft:wing:fineness                                [0.]                  aircraft:wing:fineness                                                          
     parameters:aircraft:wing:laminar_flow_lower                      [0.]                  aircraft:wing:laminar_flow_lower                                                
@@ -526,7 +526,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.climb1.parameters:aircraft:vertical_tail:laminar_flow_upper                
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.climb1.parameters:aircraft:vertical_tail:wetted_area                       
         parameters:aircraft:wing:area                                [1220.15]             traj.climb1.parameters:aircraft:wing:area                                       
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.climb1.parameters:aircraft:wing:aspect_ratio                               
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.climb1.parameters:aircraft:wing:aspect_ratio                               
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.climb1.parameters:aircraft:wing:characteristic_length                      
         parameters:aircraft:wing:fineness                            [0.]                  traj.climb1.parameters:aircraft:wing:fineness                                   
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.climb1.parameters:aircraft:wing:laminar_flow_lower                         
@@ -816,7 +816,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.cruise1.parameters:aircraft:vertical_tail:laminar_flow_upper               
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.cruise1.parameters:aircraft:vertical_tail:wetted_area                      
         parameters:aircraft:wing:area                                [1220.15]             traj.cruise1.parameters:aircraft:wing:area                                      
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.cruise1.parameters:aircraft:wing:aspect_ratio                              
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.cruise1.parameters:aircraft:wing:aspect_ratio                              
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.cruise1.parameters:aircraft:wing:characteristic_length                     
         parameters:aircraft:wing:fineness                            [0.]                  traj.cruise1.parameters:aircraft:wing:fineness                                  
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.cruise1.parameters:aircraft:wing:laminar_flow_lower                        
@@ -1106,7 +1106,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.climb2.parameters:aircraft:vertical_tail:laminar_flow_upper                
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.climb2.parameters:aircraft:vertical_tail:wetted_area                       
         parameters:aircraft:wing:area                                [1220.15]             traj.climb2.parameters:aircraft:wing:area                                       
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.climb2.parameters:aircraft:wing:aspect_ratio                               
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.climb2.parameters:aircraft:wing:aspect_ratio                               
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.climb2.parameters:aircraft:wing:characteristic_length                      
         parameters:aircraft:wing:fineness                            [0.]                  traj.climb2.parameters:aircraft:wing:fineness                                   
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.climb2.parameters:aircraft:wing:laminar_flow_lower                         
@@ -1396,7 +1396,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.cruise2.parameters:aircraft:vertical_tail:laminar_flow_upper               
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.cruise2.parameters:aircraft:vertical_tail:wetted_area                      
         parameters:aircraft:wing:area                                [1220.15]             traj.cruise2.parameters:aircraft:wing:area                                      
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.cruise2.parameters:aircraft:wing:aspect_ratio                              
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.cruise2.parameters:aircraft:wing:aspect_ratio                              
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.cruise2.parameters:aircraft:wing:characteristic_length                     
         parameters:aircraft:wing:fineness                            [0.]                  traj.cruise2.parameters:aircraft:wing:fineness                                  
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.cruise2.parameters:aircraft:wing:laminar_flow_lower                        
@@ -1686,7 +1686,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.descent1.parameters:aircraft:vertical_tail:laminar_flow_upper              
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.descent1.parameters:aircraft:vertical_tail:wetted_area                     
         parameters:aircraft:wing:area                                [1220.15]             traj.descent1.parameters:aircraft:wing:area                                     
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.descent1.parameters:aircraft:wing:aspect_ratio                             
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.descent1.parameters:aircraft:wing:aspect_ratio                             
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.descent1.parameters:aircraft:wing:characteristic_length                    
         parameters:aircraft:wing:fineness                            [0.]                  traj.descent1.parameters:aircraft:wing:fineness                                 
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.descent1.parameters:aircraft:wing:laminar_flow_lower                       
@@ -1976,7 +1976,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.res_cruise.parameters:aircraft:vertical_tail:laminar_flow_upper            
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.res_cruise.parameters:aircraft:vertical_tail:wetted_area                   
         parameters:aircraft:wing:area                                [1220.15]             traj.res_cruise.parameters:aircraft:wing:area                                   
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.res_cruise.parameters:aircraft:wing:aspect_ratio                           
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.res_cruise.parameters:aircraft:wing:aspect_ratio                           
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.res_cruise.parameters:aircraft:wing:characteristic_length                  
         parameters:aircraft:wing:fineness                            [0.]                  traj.res_cruise.parameters:aircraft:wing:fineness                               
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.res_cruise.parameters:aircraft:wing:laminar_flow_lower                     
@@ -2266,7 +2266,7 @@ traj
         parameters:aircraft:vertical_tail:laminar_flow_upper         [0.]                  traj.res_hold.parameters:aircraft:vertical_tail:laminar_flow_upper              
         parameters:aircraft:vertical_tail:wetted_area                [0.]                  traj.res_hold.parameters:aircraft:vertical_tail:wetted_area                     
         parameters:aircraft:wing:area                                [1220.15]             traj.res_hold.parameters:aircraft:wing:area                                     
-        parameters:aircraft:wing:aspect_ratio                        [0.]                  traj.res_hold.parameters:aircraft:wing:aspect_ratio                             
+        parameters:aircraft:wing:aspect_ratio                        [9.5156]              traj.res_hold.parameters:aircraft:wing:aspect_ratio                             
         parameters:aircraft:wing:characteristic_length               [0.]                  traj.res_hold.parameters:aircraft:wing:characteristic_length                    
         parameters:aircraft:wing:fineness                            [0.]                  traj.res_hold.parameters:aircraft:wing:fineness                                 
         parameters:aircraft:wing:laminar_flow_lower                  [0.]                  traj.res_hold.parameters:aircraft:wing:laminar_flow_lower                       

@@ -250,7 +250,7 @@
     [
         "aircraft:engine:reference_mass",
         [
-            5778.86
+            5493.7
         ],
         "lbm",
         "<class 'numpy.ndarray'>"
@@ -357,6 +357,12 @@
         "aircraft:wing:area",
         1220.15,
         "ft**2",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:wing:aspect_ratio",
+        9.5156,
+        "unitless",
         "<class 'float'>"
     ],
     [
@@ -634,7 +640,7 @@
     ],
     [
         "aircraft:design:gross_mass",
-        123760.0070332649,
+        118502.48808983075,
         "lbm",
         "<class 'float'>"
     ],
@@ -665,6 +671,124 @@
     [
         "mission:takeoff:lift_over_drag",
         17.35,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:anti_icing:mass",
+        0.0,
+        "lbm",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:instruments:mass",
+        0.0,
+        "lbm",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:propulsion:total_misc_mass",
+        0.0,
+        "lbm",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:engine:thrust_reversers_mass",
+        [
+            0.0
+        ],
+        "lbm",
+        "<class 'numpy.ndarray'>"
+    ],
+    [
+        "aircraft:wing:mass_scaler",
+        0.971,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:horizontal_tail:mass_scaler",
+        0.8551,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:vertical_tail:mass_scaler",
+        0.8554,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:fuselage:mass_scaler",
+        0.9477,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:landing_gear:main_gear_mass_scaler",
+        0.9105,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:landing_gear:nose_gear_mass_scaler",
+        0.9105,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:nacelle:mass_scaler",
+        [
+            0.7203
+        ],
+        "unitless",
+        "<class 'numpy.ndarray'>"
+    ],
+    [
+        "aircraft:fuel:fuel_system_mass_scaler",
+        1.1005,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:wing:surface_control_mass_scaler",
+        0.8109,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:apu:mass_scaler",
+        0.7179,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:hydraulics:mass_scaler",
+        0.8975,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:electrical:mass_scaler",
+        0.7823,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:avionics:mass_scaler",
+        0.6881,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:furnishings:mass_scaler",
+        1.2787,
+        "unitless",
+        "<class 'float'>"
+    ],
+    [
+        "aircraft:air_conditioning:mass_scaler",
+        0.6944,
         "unitless",
         "<class 'float'>"
     ],
@@ -750,7 +874,7 @@
     ],
     [
         "mission:gross_mass",
-        123760.0070332649,
+        118502.48808983075,
         "lbm",
         "<class 'float'>"
     ],
