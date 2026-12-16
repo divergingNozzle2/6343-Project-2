@@ -1,0 +1,4 @@
+iteration,WS,TW,governing,W_TO_lbm,wing_area_ft2,sls_thrust_total_lbf,aviary_success,beta Phase 1: Takeoff,beta Sustained Turn,beta Phase 2: Climb 1,beta Phase 3: Climb 2,beta Phase 4: Cruise,beta Phase 5: Climb 3,beta Phase 6: Cruise 2,beta Phase 7: Descent,beta Phase 8: Cruise 3,beta Phase 9: Loiter,beta Phase 10: Landing
+1,87.35,0.34553,Phase 3: Climb 2,116625.6,1335.15,40298.2,True,0.99571,0.93314,0.99571,0.97802,0.93314,0.8648,0.8598,0.81418,0.79854,0.78684,0.7739
+2,86.95,0.35382,Phase 1: Takeoff,117116.4,1346.94,41438.6,True,0.99573,0.93957,0.99573,0.97981,0.93957,0.86562,0.8606,0.81481,0.79877,0.78704,0.77406
+3,87.05,0.35414,Phase 1: Takeoff,117124.8,1345.49,41478.2,True,0.99573,0.93974,0.99573,0.97986,0.93974,0.86562,0.8606,0.8148,0.79874,0.78701,0.77402
