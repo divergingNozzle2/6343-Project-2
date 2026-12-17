@@ -640,7 +640,7 @@
     ],
     [
         "aircraft:design:gross_mass",
-        117124.8384159602,
+        119524.64874485054,
         "lbm",
         "<class 'float'>"
     ],
@@ -874,7 +874,7 @@
     ],
     [
         "mission:gross_mass",
-        117124.8384159602,
+        119524.64874485054,
         "lbm",
         "<class 'float'>"
     ],

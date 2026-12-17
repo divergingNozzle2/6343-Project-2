@@ -53,7 +53,7 @@ TAKEOFF = ('Phase 1: Takeoff', 'N', 'J')   # W/S is computed from T/W (N from J)
 LANDING_WS_CELL = 'AX3'                     # vertical landing limit on W/S
 EXCLUDE = []          # constraint names to leave out of the envelope, e.g. ['Phase 7: Descent']
 WS_MIN = 10.0         # ignore the envelope below this W/S (curves blow up near zero)
-TW_MARGIN = 0.0       # e.g. 0.02 puts the design point 2 % above the envelope
+TW_MARGIN = 0.1       # e.g. 0.02 puts the design point 2 % above the envelope
 
 # Where each workbook beta cell takes its value from the Aviary mission.
 #   (aviary phase, 'start' | 'end' | ('altitude', ft))

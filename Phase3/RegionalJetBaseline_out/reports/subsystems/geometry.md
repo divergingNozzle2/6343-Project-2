@@ -2,8 +2,8 @@
 ## Wing
 | Variable Name | Value | Units |
 | :- | :- | :- |
-| aircraft:wing:area | 1345.49 | ft**2 |
-| aircraft:wing:span | 113.15 | ft |
+| aircraft:wing:area | 1369.91 | ft**2 |
+| aircraft:wing:span | 114.17 | ft |
 | aircraft:wing:aspect_ratio | 9.516 | - |
 | aircraft:wing:sweep | 27.33 | deg |
 

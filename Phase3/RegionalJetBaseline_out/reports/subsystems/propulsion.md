@@ -2,7 +2,7 @@
 | Variable Name | Value | Units |
 | :- | :- | :- |
 | aircraft:propulsion:total_num_engines | 2 | - |
-| aircraft:propulsion:total_scaled_sls_thrust | 41478.24 | lbf |
+| aircraft:propulsion:total_scaled_sls_thrust | 46654.3 | lbf |
 
 ## Engines
 ### engine_RegionalJet
